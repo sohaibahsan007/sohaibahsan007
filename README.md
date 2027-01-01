@@ -2,12 +2,6 @@
 
 Tell me what your business needs. AI agents plan it, build it, test it and check each other's work. A human approves every change that matters.
 
-**What you can get**
-
-- **Your product, live:** from an idea to a written spec, design, build, tests and release.
-- **Your own software factory:** built for your team from the start, with your code, your rules and your checks.
-- **Less work by hand:** agents and integrations that take over emails, invoices, stock and reports.
-
 **Proof**
 
 - **Now:** the only engineer and the product manager of a live payments and identity platform at STORE Research Inc.
@@ -18,6 +12,8 @@ Tell me what your business needs. AI agents plan it, build it, test it and check
 
 **Tools:** TypeScript · Node.js · NestJS · Angular · React · PostgreSQL · Docker · Claude Code
 
-**Open to:** remote day-rate contracts. Based in Manchester, UK. I can start the next day. Full UK right to work.
+**Open to:** permanent, contract or part-time roles. Manchester, UK, happy to relocate to London. Full UK right to work, can start straight away.
+
+Writing: [The right AI model for every step](https://sohaibahsan.com/articles/agent-harness-lessons/)
 
 [sohaibahsan.com](https://sohaibahsan.com) · [CV](https://sohaibahsan.com/cv/) · [LinkedIn](https://www.linkedin.com/in/sohaib-ahsan/) · [hello@sohaibahsan.com](mailto:hello@sohaibahsan.com)
